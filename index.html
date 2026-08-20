@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Manager</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Product Manager</h1>
+      <p>Manage your products with JavaScript</p>
+    </header>
+
+    <main>
+      <input type="text" id="searchInput" placeholder="Search products..." />
+
+      <section class="product-form">
+        <h2>Add Product</h2>
+
+        <form id="productForm">
+          <div class="form-group">
+            <label for="productName">Product Name</label>
+            <input
+              type="text"
+              id="productName"
+              placeholder="Enter product name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="productPrice">Price</label>
+            <input type="number" id="productPrice" placeholder="Enter price" />
+          </div>
+
+          <div class="form-group">
+            <label for="productCategory">Category</label>
+
+            <select id="productCategory">
+              <option value="">Choose category</option>
+              <option value="Clothes">Clothes</option>
+              <option value="Shoes">Shoes</option>
+              <option value="Accessories">Accessories</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="productImage">Product Image</label>
+            <input type="file" id="productImage" accept="image/*" />
+          </div>
+
+          <button type="submit">Add Product</button>
+        </form>
+      </section>
+
+      <section class="products-section">
+        <h2>Products</h2>
+
+        <div id="productsContainer">
+          
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
